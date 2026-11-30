@@ -14,7 +14,7 @@
     <availability>
      <licence target="https://creativecommons.org/licenses/by/4.0/">CC-BY 4.0</licence>
     </availability>
-    <date when="2024-06-26T18:58:09.742+02:00"/>
+    <date when="2026-11-30T12:58:09.742+01:00"/>
    </publicationStmt>
    <sourceDesc>
     <bibl type="print" xml:id="ddc11d11-a0af-41aa-828c-f9c8613f76b2">Humboldt, Alexander von: Die
@@ -738,7 +738,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/118805193">Samuel Thomas von Sömmering</persName>
     </correspAction>
-
+    <note>
+        <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0002656"></ref>
+    </note>
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="66">
     <correspAction type="sent">
@@ -2151,7 +2153,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/118805193">Samuel Thomas von Sömmering</persName>
     </correspAction>
-
+   <note>
+       <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0002655"></ref>
+   </note>
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="186">
     <correspAction type="sent">
@@ -3481,7 +3485,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/118805193">Samuel Thomas von Sömmering</persName>
     </correspAction>
-
+       <note>
+           <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0002729"></ref>
+       </note>
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="304">
     <correspAction type="sent">
@@ -3624,7 +3630,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/118805193">Samuel Thomas von Sömmering</persName>
     </correspAction>
-
+   <note>
+       <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0002657"></ref>
+   </note>
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="317">
     <correspAction type="sent">
@@ -3735,7 +3743,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/117387436">Carl Ludwig Willdenow</persName>
     </correspAction>
-
+       <note>
+           <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0001183"></ref>
+       </note>   
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="327">
     <correspAction type="sent">
@@ -3935,7 +3945,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/117387436">Karl Ludwig Willdenow</persName>
     </correspAction>
-
+       <note>
+           <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0006052"></ref>
+       </note>
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="345">
     <correspAction type="sent">
@@ -4034,7 +4046,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/118805193">Samuel Thomas von Sömmering</persName>
     </correspAction>
-
+       <note>
+           <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0002658"></ref>
+       </note>
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="354">
     <correspAction type="sent">
@@ -4144,7 +4158,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/118805193">Samuel Thomas von Sömmering</persName>
     </correspAction>
-
+       <note>
+           <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0002727"></ref>
+       </note>
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="364">
     <correspAction type="sent">
@@ -4166,7 +4182,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/118805193">Samuel Thomas von Sömmering</persName>
     </correspAction>
-
+       <note>
+           <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0001182"></ref>
+       </note>
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="366">
     <correspAction type="sent">
@@ -4177,7 +4195,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/118805193">Samuel Thomas von Sömmering</persName>
     </correspAction>
-
+       <note>
+           <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0008511"></ref>
+       </note>
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="367">
     <correspAction type="sent">
@@ -4386,7 +4406,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/117387436">Karl Ludwig Willdenow</persName>
     </correspAction>
-
+       <note>
+           <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0001201"></ref>
+       </note>
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="385">
     <correspAction type="sent">
@@ -4444,7 +4466,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/117387436">Karl Ludwig Willdenow</persName>
     </correspAction>
-
+       <note>
+           <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0001199"></ref>
+       </note>
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="390">
     <correspAction type="sent">
@@ -5358,7 +5382,9 @@
     <correspAction type="received">
      <persName ref="http://d-nb.info/gnd/117387436">Karl Ludwig Willdenow</persName>
     </correspAction>
-
+       <note>
+           <ref type="https://lod.academy/cmif/vocab/terms#seeAlso" target="https://edition-humboldt.de/H0001200"></ref>
+       </note>
    </correspDesc>
    <correspDesc source="#ddc11d11-a0af-41aa-828c-f9c8613f76b2" key="472">
     <correspAction type="sent">
